@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Credit Card Form</title>
+  <link rel="icon" href="favicon.ico" />
+  <link rel="stylesheet" href="forms.css" />
+</head>
+<body>
+  <form id="ccForm" novalidate class="wrap">
+    <div class="cards">
+      <section class="card back" aria-hidden="true">
+        <div class="stripe"></div>
+        <div class="cvc">
+          <div class="cvc-label">CVC/CVV</div>
+          <input type="text" placeholder="xxx" />
+        </div>
+      </section>
+
+      <section class="card front" aria-label="Credit card form">
+        <div class="top">
+          <div class="total">TOTAL: $199</div>
+          <div class="icon" aria-hidden="true">💳</div>
+        </div>
+
+        <div class="field">
+          <label for="cardNumber">CARD NUMBER</label>
+          <input id="cardNumber" type="text" inputmode="numeric" placeholder="1234 5678 9101 1020" />
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="cardHolder">CARD HOLDER</label>
+            <input id="cardHolder" type="text" placeholder="John Doe" />
+          </div>
+
+          <div id="cardExpiration" class="field exp">
+            <label id="expirationDate" for="month">EXPIRATION</label>
+            <div class="exp-row">
+              <input id="month" type="text" name="expMonth" placeholder="MM" inputmode="numeric" maxlength="2" aria-labelledby="expirationDate" />
+              <input id="year" type="text" name="expYear" placeholder="YY" inputmode="numeric" maxlength="2" aria-labelledby="expirationDate" />
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="actions">
+      <p id="message" role="status" aria-live="polite"></p>
+      <button type="submit">Submit</button>
+    </div>
+
+    <script src="script.js"></script>
+  </form>
+</body>
+</html>
